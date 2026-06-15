@@ -1,0 +1,96 @@
+﻿
+.staff-stat-card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+    .staff-stat-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(0,0,0,.08) !important;
+    }
+
+.avatar-initial {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 13px;
+    flex-shrink: 0;
+    background-color: rgba(13, 110, 253, 0.1);
+    color: #0d6efd;
+}
+
+#detail-avatar {
+    width: 56px !important;
+    height: 56px !important;
+    font-size: 22px !important;
+}
+
+.table-staff thead th {
+    background-color: #f9fafb;
+    color: #6c757d;
+    font-size: 12px;
+    text-transform: uppercase;
+    padding: 12px 15px;
+    border: none;
+    letter-spacing: .04em;
+}
+
+.table-staff tbody tr.staff-row:hover {
+    background-color: #f0f7ff;
+    transition: background-color 0.15s;
+}
+
+.table-staff .btn-sm.rounded-circle {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.15s, transform 0.1s;
+}
+
+    .table-staff .btn-sm.rounded-circle:hover {
+        transform: scale(1.1);
+    }
+
+.upload-placeholder {
+    width: 80px;
+    height: 80px;
+    border: 2px dashed #dee2e6;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #adb5bd;
+    cursor: pointer;
+    transition: all 0.2s;
+    background-color: #f8f9fa;
+}
+
+    .upload-placeholder:hover {
+        border-color: #0d6efd;
+        color: #0d6efd;
+    }
+
+.form-control.is-invalid,
+.form-select.is-invalid {
+    border: 1px solid #dc3545 !important;
+}
+
+.input-group .toggle-password {
+    border-left: 1px solid #e9ecef;
+    background-color: white;
+    color: #6c757d;
+}
+
+    .input-group .toggle-password:hover {
+        color: #0d6efd;
+    }

@@ -1,0 +1,31 @@
+﻿.topbar-wrapper {
+    height: 85px;
+    z-index: 1030;
+    position: sticky;
+    top: 0;
+    width: 100%;
+}
+
+
+.topbar-logo-area {
+    width: 16.666667%;
+    height: 100%;
+}
+
+.topbar-search-wrapper {
+    max-width: 700px;
+    width: 100%;
+}
+
+.topbar-search-input:focus {
+    box-shadow: none !important;
+    border-color: #dee2e6;
+}
+
+.topbar-avatar {
+    transition: transform 0.2s ease-in-out;
+}
+
+    .topbar-avatar:hover {
+        transform: scale(1.08);
+    }

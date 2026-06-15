@@ -1,0 +1,15 @@
+﻿namespace DuAnCuoiKy_QuanLyHieuThuoc.Helpers
+{
+    public static class CurrencyHelper
+    {
+        public static string FormatVND(decimal amount)
+        {
+            return amount.ToString("N0") + "đ";
+        }
+
+        public static string ToVnd(decimal amount)
+        {
+            return amount.ToString("N0") + "đ";
+        }
+    }
+}
